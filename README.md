@@ -10,7 +10,7 @@
 
 This project focuses on analyzing DataCo, a global sports products company operating across five markets: Europe, Latin America, Pacific Asia, USCA, and Africa.
 
-Using approximately 180,000 order-item records from 2015 to 2018, the project aims to evaluate supply chain performance, identify operational inefficiencies, and uncover opportunities to improve profitability and customer experience.
+Using approximately 180,000 order-item records from 2015 to 2017, the project aims to evaluate supply chain performance, identify operational inefficiencies, and uncover opportunities to improve profitability and customer experience.
 
 ## 🎯 Business Challenges
 
