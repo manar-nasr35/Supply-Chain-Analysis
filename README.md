@@ -61,14 +61,12 @@ The project focuses on addressing five key business challenges:
 
 ## 👩‍💻 Team Responsibilities
 
-| Tool | Responsibilities |
-|---|---|
-| Microsoft Excel | Data Cleaning, Calculations, Pivot Tables, and Dashboard Development |
-| Power BI | Data Preparation, Transformation, Modeling, DAX Measures, Calculated Columns, and Interactive Dashboards |
-| SQL | Database Design, Data Querying, Analytical Queries, and Business Case Investigation |
-| Tableau | Data Visualization and Dashboard Development |
-
-*Team members collaborated across different project activities.*
+| Tool | Responsibilities | Team Members |
+|---|---|---|
+| Power BI | Data Preparation, Transformation, Modeling, DAX Measures, Calculated Columns, and Interactive Dashboards | All Team Members |
+| Tableau | Data Visualization and Dashboard Development | Nour, Manar, and Martin |
+| Excel | Data Cleaning, Calculations, Pivot Tables, and Dashboard Development | Nour |
+| SQL | Database Design, Data Querying, Analytical Queries, and Business Case Investigation | Manar |
 
 ##  Instructor
 
